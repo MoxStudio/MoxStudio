@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Mohamed 👋
 
-<!--
-**MoxStudio/MoxStudio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an Informatics student at Arizona State University interested in backend software development.
 
-Here are some ideas to get you started:
+### 💻 Technologies
+- Python
+- Java
+- TypeScript
+- JavaScript
+- SQL
+- Node.js
+- FastAPI
+- REST APIs
+- SQLite
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Currently
+- Learning TypeScript and Node.js
+- Building backend projects and APIs
+  
+
+### 🎯 Interests
+- Backend Development
+- Software Engineering
+- API Development
+- Databases
