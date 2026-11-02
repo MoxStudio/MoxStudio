@@ -1,22 +1,22 @@
 <div align="center">
 
-# Hey, I'm Mohamed 👋
+# Mohamed
 
-**Backend Development · Software Engineering · AI**
+Informatics student at **Arizona State University**
 
-Informatics student at **Arizona State University** building projects, learning how systems work, and exploring the intersection of backend engineering and AI.
+Backend Development · Python · APIs · AI
 
 </div>
 
 ---
 
-### 👨‍💻 About Me
+### About Me
 
-I like building things that solve real problems. My main focus is backend development—APIs, databases, and the systems behind applications—with a growing interest in AI engineering and infrastructure.
+I'm studying Informatics at ASU and mainly interested in backend development. I like working with APIs, databases, and figuring out how everything works behind the scenes.
 
-I'm learning by building, experimenting, and improving projects over time.
+I've also been getting more into AI and trying to build projects around what I'm learning.
 
-### 🛠️ Tech Stack
+### Tech Stack
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
@@ -29,27 +29,18 @@ I'm learning by building, experimenting, and improving projects over time.
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
 </p>
 
-### 🚀 What I'm Building
+### What I'm Working On
 
-| Project | Overview |
+| Project | Description |
 | --- | --- |
-| **ReviewPilot** 🧠 | An AI code-review product in early development. The current frontend prototype explores how developers could review pull requests, surface issues, and evaluate AI-assisted feedback. |
-| **COURTIQ** 📊 | A sports analytics project exploring statistical models, matchup projections, Monte Carlo simulations, and prediction evaluation. |
-| **OrbitQueue** ⚙️ | A distributed task-processing system concept focused on background jobs, worker queues, retries, scheduling, and observability. |
+| **ReviewPilot** | An AI code review project. I'm working on the interface and exploring how to bring code analysis into the review process. |
+| **COURTIQ** | A sports analytics project where I work with matchup data, simulations, and prediction models. |
+| **OrbitQueue** | Exploring backend task queues, background jobs, workers, retries, and monitoring. |
 
-*Some projects are developed in private repositories while I work on them.*
+*Some of my projects are in private repos while I'm working on them.*
 
-### 🎯 Current Focus
+### Right Now
 
-- Strengthening my **Python and backend engineering** fundamentals
-- Building **APIs** and working with **databases**
-- Exploring **AI models, evaluation, and infrastructure**
-- Learning more about **system design** and reliable services
-
----
-
-<div align="center">
-
-**Build. Test. Learn. Improve.**
-
-</div>
+- Getting better at Python and backend development
+- Building and testing APIs
+- Learning more about AI and system design
