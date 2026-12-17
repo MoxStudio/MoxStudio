@@ -33,8 +33,8 @@ I've also been getting more into AI and trying to build projects around what I'm
 
 | Project | Description |
 | --- | --- |
-| **ReviewPilot** | An AI code review project. I'm working on the interface and exploring how to bring code analysis into the review process. |
-| **COURTIQ** | A sports analytics project where I work with matchup data, simulations, and prediction models. |
+| **LedgerCore** | A double-entry transaction engine focused on safe concurrent transfers, idempotency, and ledger consistency. |
+| **LLM Gateway** | An OpenAI-compatible gateway for multiple AI providers, focused on distributed rate limiting, provider failover, and cost control. |
 | **OrbitQueue** | Exploring backend task queues, background jobs, workers, retries, and monitoring. |
 
 *Some of my projects are in private repos while I'm working on them.*
